@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Collection | ADAA Boutique</title>
+
+    <link rel="stylesheet" 
+    href="collection.css">
+
+</head>
+
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+        <div class="logo">
+            ADAA BOUTIQUE
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="featured.html">Featured</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- COLLECTION -->
+
+    <section class="collection" id="collection">
+
+        <div class="collection-heading">
+
+            <span>✦ ADAA COLLECTION ✦</span>
+
+            <h2>Our Collection</h2>
+
+            <p>
+                Explore our curated collection of elegant
+                designs, crafted with care and tradition.
+            </p>
+
+        </div>
+
+
+        <div class="collection-grid">
+
+            <div class="collection-card"
+                 onclick="showCollection('suits')">
+
+                <img src="images/designer-suits.jpg"
+                     alt="Designer Suits">
+
+                <h3>Designer Suits</h3>
+
+            </div>
+
+
+            <div class="collection-card"
+                 onclick="showCollection('kurtis')">
+
+                <img src="images/elegant-kurtis.jpg"
+                     alt="Elegant Kurtis">
+
+                <h3>Elegant Kurtis</h3>
+
+            </div>
+
+
+            <div class="collection-card"
+                 onclick="showCollection('lehengas')">
+
+                <img src="images/designer-lehengas.jpg"
+                     alt="Designer Lehengas">
+
+                <h3>Designer Lehengas</h3>
+
+            </div>
+
+
+            <div class="collection-card"
+                 onclick="showCollection('stitching')">
+
+                <img src="images/custom-stitching.jpg"
+                     alt="Custom Stitching">
+
+                <h3>Custom Stitching</h3>
+
+            </div>
+
+        </div>
+
+
+        <!-- COLLECTION SHOWCASE -->
+
+        <section id="collection-showcase">
+
+            <h2 id="showcase-title"></h2>
+
+            <p id="showcase-description"></p>
+
+            <div id="showcase-grid"></div>
+
+        </section>
+
+    </section>
+
+    <footer class="footer">
+
+    <p>© 2026 ADAA Boutique. All Rights Reserved.</p>
+
+</footer>
+
+
+    <script src="script.js"></script>
+
+    
+
+</body>
+</html>

@@ -1,0 +1,1028 @@
+/* =========================================
+   ADAA BOUTIQUE — COLLECTION PAGE
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #fffaf2;
+    color: #4a2c2a;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    width: 100%;
+    padding: 20px 50px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #f8f1e3;
+    border-bottom: 1px solid #d8b98a;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #6b1f2a;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    position: relative;
+
+    text-decoration: none;
+    color: #4a2c2a;
+
+    font-size: 15px;
+
+    transition: 0.3s ease;
+}
+
+.nav-links a::after {
+    content: "";
+
+    position: absolute;
+    left: 50%;
+    bottom: -7px;
+
+    width: 0;
+    height: 2px;
+
+    background: #9b6b35;
+
+    transform: translateX(-50%);
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #8b2635;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+
+/* =========================================
+   COLLECTION HEADER
+========================================= */
+
+.collection {
+    padding: 90px 50px 100px;
+
+    background: #fffaf2;
+
+    text-align: center;
+}
+
+.collection-heading {
+    max-width: 700px;
+    margin: 0 auto 60px;
+}
+
+.collection-heading span {
+    color: #b89455;
+
+    font-size: 14px;
+    letter-spacing: 4px;
+}
+
+.collection-heading h2 {
+    margin: 15px 0;
+
+    color: #641b25;
+
+    font-family: Georgia, serif;
+    font-size: 44px;
+    letter-spacing: 3px;
+}
+
+.collection-heading p {
+    max-width: 600px;
+    margin: 0 auto;
+
+    color: #604f43;
+
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   COLLECTION CARDS
+========================================= */
+
+.collection-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.collection-card {
+    background: #f5ead7;
+
+    border: 1px solid #d8b98a;
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.collection-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 15px 30px rgba(100, 27, 37, 0.16);
+}
+
+.collection-card img {
+    display: block;
+
+    width: 100%;
+    height: 300px;
+
+    object-fit: contain;
+
+    background: #ffffff;
+
+    transition: transform 0.4s ease;
+}
+
+.collection-card:hover img {
+    transform: scale(1.04);
+}
+
+.collection-card h3 {
+    padding: 18px 10px;
+
+    color: #641b25;
+
+    font-family: Georgia, serif;
+    font-size: 19px;
+    letter-spacing: 1px;
+}
+
+.collection-card:hover h3 {
+    color: #9b6b35;
+}
+
+
+/* =========================================
+   COLLECTION SHOWCASE
+========================================= */
+
+#collection-showcase {
+    max-width: 1100px;
+
+    margin: 80px auto 0;
+    padding: 70px 35px;
+
+    background: #f5ead7;
+
+    border-top: 1px solid #d8b98a;
+    border-bottom: 1px solid #d8b98a;
+
+    text-align: center;
+}
+
+#showcase-title {
+    color: #641b25;
+
+    font-family: Georgia, serif;
+    font-size: 38px;
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+}
+
+#showcase-description {
+    max-width: 600px;
+
+    margin: 0 auto 45px;
+
+    color: #604f43;
+
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   SHOWCASE GRID
+========================================= */
+
+#showcase-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.showcase-item {
+    overflow: hidden;
+
+    background: #ffffff;
+
+    border: 1px solid #d8b98a;
+    border-radius: 14px;
+}
+
+.showcase-item img {
+    display: block;
+
+    width: 100%;
+    height: 380px;
+
+    object-fit: contain;
+
+    background: #ffffff;
+
+    transition: transform 0.4s ease;
+}
+
+.showcase-item:hover img {
+    transform: scale(1.04);
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    margin-top: 60px;
+
+    padding: 30px 20px;
+
+    background: #6b1f2a;
+
+    text-align: center;
+
+    border-top: 3px solid #9b6b35;
+}
+
+.footer p {
+    color: #f5ead7;
+
+    font-family: Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 18px 20px;
+
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 18px;
+
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+
+    .collection {
+        padding: 65px 20px 80px;
+    }
+
+    .collection-heading h2 {
+        font-size: 34px;
+    }
+
+    .collection-heading p {
+        font-size: 15px;
+    }
+
+
+    .collection-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .collection-card img {
+        height: 230px;
+    }
+
+    .collection-card h3 {
+        padding: 15px 5px;
+        font-size: 16px;
+    }
+
+
+    #collection-showcase {
+        margin-top: 50px;
+        padding: 50px 15px;
+    }
+
+    #showcase-title {
+        font-size: 30px;
+    }
+
+    #showcase-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .showcase-item img {
+        height: auto;
+        max-height: 500px;
+    }
+
+
+    .footer {
+        margin-top: 40px;
+    }
+
+}
+/* ===== FINAL COLLECTION CARD IMAGE FIX ===== */
+
+.collection-card img {
+    width: 100% !important;
+    height: 400px !important;
+    object-fit: cover !important;
+    display: block;
+}
+/* ===== HIDE COLLECTION SHOWCASE UNTIL CARD IS CLICKED ===== */
+
+#collection-showcase {
+    display: none;
+}
+
+/* ===== FOOTER ===== */
+
+.footer {
+    padding: 30px 20px;
+    background: #6b1f2a;
+    text-align: center;
+    border-top: 3px solid #9b6b35;
+}
+
+.footer p {
+    margin: 0;
+    color: #f5ead7;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* =========================================
+   E-COMMERCE PRODUCT CARDS
+========================================= */
+
+.product-info {
+    padding: 20px 15px 22px;
+    text-align: center;
+}
+
+.product-info h3 {
+    margin: 0 0 8px;
+
+    color: #641b25;
+
+    font-family: Georgia, serif;
+    font-size: 19px;
+    letter-spacing: 1px;
+}
+
+.product-price {
+    margin: 0 0 18px;
+
+    color: #9b6b35;
+
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+/* ===== PRODUCT BUTTONS ===== */
+
+.product-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.product-buttons button {
+    padding: 11px 16px;
+
+    border: none;
+    border-radius: 6px;
+
+    font-family: Georgia, serif;
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+/* ADD TO CART */
+
+.add-cart-btn {
+    background: #6b1f2a;
+    color: #f5ead7;
+}
+
+.add-cart-btn:hover {
+    background: #8b2635;
+    transform: translateY(-2px);
+}
+
+
+/* BUY NOW */
+
+.buy-now-btn {
+    background: #b89455;
+    color: white;
+}
+
+.buy-now-btn:hover {
+    background: #9b6b35;
+    transform: translateY(-2px);
+}
+
+
+/* ===== CART PRODUCT IMAGE ===== */
+
+.showcase-item img {
+    width: 100%;
+    height: 380px;
+
+    display: block;
+
+    object-fit: contain;
+
+    background: #ffffff;
+}
+
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 768px) {
+
+    .product-buttons {
+        flex-direction: column;
+    }
+
+    .product-buttons button {
+        width: 100%;
+    }
+
+}
+
+/* =========================================
+   ADAA E-COMMERCE PRODUCT CARD — FINAL
+========================================= */
+
+.showcase-item {
+    overflow: hidden;
+    background: #fffaf2;
+    border: 1px solid #d8b98a;
+    border-radius: 14px;
+
+    box-shadow: 0 8px 20px rgba(74, 44, 42, 0.08);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.showcase-item:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 14px 28px rgba(100, 27, 37, 0.15);
+}
+
+
+/* IMAGE */
+
+.showcase-item img {
+    width: 100%;
+    height: 380px;
+
+    display: block;
+
+    object-fit: contain;
+    background: #ffffff;
+}
+
+
+/* PRODUCT INFORMATION */
+
+.product-info {
+    padding: 25px 22px 28px;
+    text-align: center;
+}
+
+
+/* PRODUCT NAME / DESCRIPTION */
+
+.product-info h3 {
+    margin: 0 0 14px;
+
+    color: #641b25;
+
+    font-family: Georgia, serif;
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+
+/* PRICE */
+
+.product-price {
+    margin: 0 0 24px;
+
+    color: #9b6b35;
+
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+/* BUTTON AREA */
+
+.product-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 16px;
+
+    margin-top: 5px;
+}
+
+
+/* BOTH BUTTONS */
+
+.product-buttons button {
+    min-width: 125px;
+
+    padding: 12px 18px;
+
+    border-radius: 30px;
+
+    font-family: Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* ADD TO CART */
+
+.add-cart-btn {
+    background: #6b1f2a;
+    color: #f5ead7;
+
+    border: 1px solid #6b1f2a;
+}
+
+.add-cart-btn:hover {
+    background: #8b2635;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 7px 15px rgba(107, 31, 42, 0.25);
+}
+
+
+/* BUY NOW */
+
+.buy-now-btn {
+    background: transparent;
+    color: #6b1f2a;
+
+    border: 1px solid #b89455;
+}
+
+.buy-now-btn:hover {
+    background: #b89455;
+    color: white;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 7px 15px rgba(184, 148, 85, 0.25);
+}
+
+
+/* BUTTON CLICK EFFECT */
+
+.product-buttons button:active {
+    transform: scale(0.96);
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .product-info {
+        padding: 22px 18px 25px;
+    }
+
+    .product-buttons {
+        gap: 12px;
+    }
+
+    .product-buttons button {
+        min-width: 0;
+        flex: 1;
+        padding: 12px 10px;
+    }
+
+}
+
+/* =========================================
+   ADAA CART POPUP
+========================================= */
+
+.cart-popup {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9999;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(74, 44, 42, 0.45);
+
+    backdrop-filter: blur(4px);
+}
+
+
+.cart-popup-box {
+    width: 100%;
+    max-width: 430px;
+
+    padding: 35px 30px;
+
+    background: #fffaf2;
+
+    border: 1px solid #d8b98a;
+
+    border-top: 4px solid #9b6b35;
+
+    border-radius: 16px;
+
+    text-align: center;
+
+    box-shadow:
+        0 20px 50px rgba(74, 44, 42, 0.25);
+
+    animation: popupAppear 0.25s ease;
+}
+
+
+.cart-popup-icon {
+    color: #b89455;
+
+    font-size: 25px;
+
+    margin-bottom: 10px;
+}
+
+
+.cart-popup-box h3 {
+    margin-bottom: 12px;
+
+    color: #641b25;
+
+    font-family: Georgia, serif;
+
+    font-size: 22px;
+
+    letter-spacing: 2px;
+}
+
+
+.cart-popup-box p {
+    margin-bottom: 25px;
+
+    color: #604f43;
+
+    font-family: Georgia, serif;
+
+    font-size: 15px;
+
+    line-height: 1.6;
+}
+
+
+/* BUTTON CONTAINER */
+
+.cart-popup-buttons {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    flex-wrap: wrap;
+}
+
+
+/* BOTH BUTTONS */
+
+.continue-shopping-btn,
+.go-cart-btn {
+
+    min-width: 145px;
+
+    padding: 12px 18px;
+
+    border-radius: 7px;
+
+    font-family: Georgia, serif;
+
+    font-size: 14px;
+
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+/* CONTINUE SHOPPING */
+
+.continue-shopping-btn {
+
+    background: transparent;
+
+    color: #6b1f2a;
+
+    border: 1px solid #9b6b35;
+}
+
+.continue-shopping-btn:hover {
+
+    background: #f5ead7;
+
+    transform: translateY(-2px);
+}
+
+
+/* GO TO CART */
+
+.go-cart-btn {
+
+    background: #6b1f2a;
+
+    color: #f5ead7;
+
+    border: 1px solid #6b1f2a;
+}
+
+.go-cart-btn:hover {
+
+    background: #8b2635;
+
+    transform: translateY(-2px);
+}
+
+
+/* SINGLE BUTTON */
+
+.single-cart-btn {
+
+    min-width: 180px;
+}
+
+
+/* POPUP ANIMATION */
+
+@keyframes popupAppear {
+
+    from {
+        opacity: 0;
+        transform: scale(0.92);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+}
+
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+
+    .cart-popup-buttons {
+
+        flex-direction: column;
+
+        align-items: center;
+
+        gap: 12px;
+    }
+
+    .continue-shopping-btn,
+    .go-cart-btn {
+
+        width: 100%;
+
+        max-width: 250px;
+    }
+
+}
+
+/* =========================================
+   CART POPUP — ADAA THEME
+========================================= */
+
+.cart-popup {
+    position: fixed;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(74, 44, 42, 0.35);
+
+    z-index: 9999;
+}
+
+
+.cart-popup-box {
+    width: 90%;
+    max-width: 430px;
+
+    padding: 35px 30px;
+
+    background: #fffaf2;
+
+    border: 1px solid #d8b98a;
+    border-top: 4px solid #9b6b35;
+
+    border-radius: 14px;
+
+    text-align: center;
+
+    box-shadow: 0 20px 50px rgba(74, 44, 42, 0.25);
+}
+
+
+.cart-popup-box h3 {
+    margin-bottom: 15px;
+
+    color: #641b25;
+
+    font-family: Georgia, serif;
+    font-size: 24px;
+}
+
+
+.cart-popup-box p {
+    margin-bottom: 28px;
+
+    color: #604f43;
+
+    font-family: Georgia, serif;
+    font-size: 16px;
+
+    line-height: 1.7;
+}
+
+
+.cart-popup-box p strong {
+    color: #641b25;
+}
+
+
+.cart-popup-buttons {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 14px;
+}
+
+
+.cart-popup-buttons button {
+    padding: 12px 18px;
+
+    border-radius: 7px;
+
+    font-family: Georgia, serif;
+    font-size: 14px;
+
+    letter-spacing: 0.5px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+.continue-shopping-btn {
+    background: transparent;
+
+    color: #641b25;
+
+    border: 1px solid #9b6b35;
+}
+
+
+.continue-shopping-btn:hover {
+    background: #f5ead7;
+
+    transform: translateY(-2px);
+}
+
+
+.continue-cart-btn {
+    background: #6b1f2a;
+
+    color: #f5ead7;
+
+    border: 1px solid #6b1f2a;
+}
+
+
+.continue-cart-btn:hover {
+    background: #8b2635;
+
+    transform: translateY(-2px);
+}
+
+
+/* MOBILE */
+
+@media (max-width: 500px) {
+
+    .cart-popup-box {
+        padding: 30px 20px;
+    }
+
+    .cart-popup-buttons {
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+    .cart-popup-buttons button {
+        width: 100%;
+    }
+}

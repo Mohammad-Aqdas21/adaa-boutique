@@ -1,0 +1,489 @@
+/* =========================================
+   ADAA BOUTIQUE — CHECKOUT PAGE
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    font-family: Georgia, serif;
+
+    background: #fffaf2;
+
+    color: #4a2c2a;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+
+    width: 100%;
+
+    padding: 20px 50px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    background: #f8f1e3;
+
+    border-bottom: 1px solid #d8b98a;
+}
+
+.logo {
+
+    color: #6b1f2a;
+
+    font-size: 26px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+}
+
+.nav-links {
+
+    display: flex;
+
+    gap: 35px;
+
+    list-style: none;
+}
+
+.nav-links a {
+
+    position: relative;
+
+    color: #4a2c2a;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    transition: 0.3s ease;
+}
+
+.nav-links a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+
+    bottom: -7px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: #9b6b35;
+
+    transform: translateX(-50%);
+
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+
+    color: #8b2635;
+}
+
+.nav-links a:hover::after {
+
+    width: 100%;
+}
+
+
+/* =========================================
+   CHECKOUT SECTION
+========================================= */
+
+.checkout-section {
+
+    flex: 1;
+
+    padding: 80px 30px 100px;
+
+    background: #fffaf2;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.checkout-heading {
+
+    max-width: 700px;
+
+    margin: 0 auto 55px;
+
+    text-align: center;
+}
+
+.checkout-heading span {
+
+    color: #b89455;
+
+    font-size: 14px;
+
+    letter-spacing: 4px;
+}
+
+.checkout-heading h1 {
+
+    margin: 15px 0;
+
+    color: #641b25;
+
+    font-size: 44px;
+
+    letter-spacing: 3px;
+}
+
+.checkout-heading p {
+
+    color: #604f43;
+
+    font-size: 17px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.checkout-container {
+
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 0.8fr;
+
+    gap: 35px;
+
+    align-items: start;
+}
+
+
+/* =========================================
+   CUSTOMER DETAILS
+========================================= */
+
+.customer-details {
+
+    padding: 35px;
+
+    background: #f5ead7;
+
+    border: 1px solid #d8b98a;
+
+    border-radius: 16px;
+}
+
+.customer-details h2,
+.order-summary h2 {
+
+    color: #641b25;
+
+    font-size: 25px;
+
+    margin-bottom: 30px;
+
+    letter-spacing: 1px;
+}
+
+.customer-details label {
+
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #604f43;
+
+    font-size: 15px;
+}
+
+.customer-details input,
+.customer-details textarea {
+
+    width: 100%;
+
+    padding: 13px 15px;
+
+    margin-bottom: 22px;
+
+    border: 1px solid #d8b98a;
+
+    border-radius: 8px;
+
+    background: #fffaf2;
+
+    color: #4a2c2a;
+
+    font-family: Georgia, serif;
+
+    font-size: 15px;
+
+    outline: none;
+}
+
+.customer-details textarea {
+
+    min-height: 110px;
+
+    resize: vertical;
+}
+
+.customer-details input:focus,
+.customer-details textarea:focus {
+
+    border-color: #9b6b35;
+
+    box-shadow: 0 0 0 2px rgba(155, 107, 53, 0.08);
+}
+
+
+/* =========================================
+   PLACE ORDER
+========================================= */
+
+.place-order-btn {
+
+    width: 100%;
+
+    padding: 15px 20px;
+
+    margin-top: 5px;
+
+    border: 1px solid #6b1f2a;
+
+    border-radius: 8px;
+
+    background: #6b1f2a;
+
+    color: #f5ead7;
+
+    font-family: Georgia, serif;
+
+    font-size: 15px;
+
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.place-order-btn:hover {
+
+    background: #8b2635;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   ORDER SUMMARY
+========================================= */
+
+.order-summary {
+
+    padding: 35px;
+
+    background: #f5ead7;
+
+    border: 1px solid #d8b98a;
+
+    border-radius: 16px;
+}
+
+.checkout-item {
+
+    display: flex;
+
+    gap: 15px;
+
+    align-items: center;
+
+    padding: 18px 0;
+
+    border-bottom: 1px solid #d8b98a;
+}
+
+.checkout-item img {
+
+    width: 75px;
+
+    height: 90px;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+
+    border: 1px solid #d8b98a;
+
+    background: #fffaf2;
+}
+
+.checkout-item-info {
+
+    flex: 1;
+}
+
+.checkout-item-info h3 {
+
+    color: #641b25;
+
+    font-size: 16px;
+
+    margin-bottom: 7px;
+}
+
+.checkout-item-info p {
+
+    color: #604f43;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   TOTAL
+========================================= */
+
+.summary-divider {
+
+    height: 1px;
+
+    margin: 25px 0;
+
+    background: #d8b98a;
+}
+
+.total-row {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    color: #641b25;
+
+    font-size: 20px;
+}
+
+.total-row strong {
+
+    color: #6b1f2a;
+
+    font-size: 22px;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+
+    padding: 30px 20px;
+
+    background: #6b1f2a;
+
+    text-align: center;
+
+    border-top: 3px solid #9b6b35;
+}
+
+.footer p {
+
+    color: #f5ead7;
+
+    font-size: 14px;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+
+        padding: 18px 20px;
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .nav-links {
+
+        gap: 18px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .nav-links a {
+
+        font-size: 13px;
+    }
+
+    .checkout-section {
+
+        padding: 60px 20px 80px;
+    }
+
+    .checkout-heading h1 {
+
+        font-size: 34px;
+    }
+
+    .checkout-heading p {
+
+        font-size: 15px;
+    }
+
+    .checkout-container {
+
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    .customer-details,
+    .order-summary {
+
+        padding: 25px 20px;
+    }
+
+}

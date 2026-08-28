@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en"></html>
+<head></head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+    <title>ADAA BOUTIQUE</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    
+    <nav class="navbar">
+    <div class="logo">
+        ADAA BOUTIQUE
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="collection.html">Collection</a></li>
+        <li><a href="featured.html">Featured</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+    <!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-image">
+
+    <img class="hero-main-image"
+         src="images/hero.jpg"
+         alt="ADAA Boutique">
+
+    <img class="hero-second-image"
+         src="images/hero2.jpg"
+         alt="ADAA Boutique Fashion">
+
+</div>
+
+
+
+    <div class="hero-content">
+
+    <span>✦ ADAA BOUTIQUE ✦</span>
+
+    <h1>
+        Tradition in<br>
+        Every Stitch
+    </h1>
+
+    <p>
+        Timeless designs crafted with elegance,
+        tradition and a touch of your personality.
+    </p>
+
+    <div class="hero-decoration">
+        ✦
+    </div>
+
+</div>
+</section>
+
+<!-- FASHION SLIDER -->
+
+<section class="fashion-slider">
+
+    <div class="slider-heading">
+        <span>✦ ADAA EDIT ✦</span>
+        <h2>Fashion Stories</h2>
+        <p>
+            Discover elegance through every design.
+        </p>
+    </div>
+
+    <div class="slider-container">
+
+        <button class="slider-btn prev-btn" onclick="previousSlide()">
+            ‹
+        </button>
+
+        <div class="slider-track">
+
+            <div class="fashion-slide active">
+                <img src="images/slider1.jpg" alt="ADAA Fashion Design">
+            </div>
+
+            <div class="fashion-slide">
+                <img src="images/slider2.jpg" alt="ADAA Fashion Design">
+            </div>
+
+            <div class="fashion-slide">
+                <img src="images/slider3.jpg" alt="ADAA Fashion Design">
+            </div>
+
+            <div class="fashion-slide">
+                <img src="images/slider4.jpg" alt="ADAA Fashion Design">
+            </div>
+
+        </div>
+
+        <button class="slider-btn next-btn" onclick="nextSlide()">
+            ›
+        </button>
+
+    </div>
+
+    <div class="slider-dots">
+        <span class="slider-dot active" onclick="goToSlide(0)"></span>
+        <span class="slider-dot" onclick="goToSlide(1)"></span>
+        <span class="slider-dot" onclick="goToSlide(2)"></span>
+        <span class="slider-dot" onclick="goToSlide(3)"></span>
+    </div>
+
+</section>
+
+<!-- ADAA SIGNATURE -->
+
+<section class="adaa-signature">
+
+    <div class="signature-decoration">✦</div>
+
+    <span class="signature-label">THE ADAA SIGNATURE</span>
+
+    <h2>Where Tradition Meets Your Style</h2>
+
+    <p>
+        Every outfit is thoughtfully stitched with care,
+        elegance and attention to detail — creating a style
+        that feels uniquely yours.
+    </p>
+
+    <div class="signature-line">
+        <span>✦</span>
+    </div>
+
+</section>
+        
+    <!-- FOOTER -->
+
+<footer class="footer">
+
+    <p>© 2026 ADAA Boutique. All Rights Reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

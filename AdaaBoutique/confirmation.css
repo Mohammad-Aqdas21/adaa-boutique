@@ -1,0 +1,457 @@
+/* =========================================
+   ADAA BOUTIQUE — CONFIRMATION PAGE
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    font-family: Georgia, serif;
+
+    background: #fffaf2;
+    color: #4a2c2a;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    width: 100%;
+
+    padding: 20px 50px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #f8f1e3;
+
+    border-bottom: 1px solid #d8b98a;
+}
+
+.logo {
+    color: #6b1f2a;
+
+    font-size: 26px;
+    font-weight: bold;
+
+    letter-spacing: 3px;
+}
+
+.nav-links {
+    display: flex;
+
+    gap: 35px;
+
+    list-style: none;
+}
+
+.nav-links a {
+    position: relative;
+
+    color: #4a2c2a;
+
+    text-decoration: none;
+
+    font-size: 15px;
+
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #8b2635;
+}
+
+.nav-links a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+    bottom: -7px;
+
+    width: 0;
+    height: 2px;
+
+    background: #9b6b35;
+
+    transform: translateX(-50%);
+
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+
+/* =========================================
+   CONFIRMATION SECTION
+========================================= */
+
+.confirmation-section {
+    flex: 1;
+
+    min-height: 650px;
+
+    padding: 80px 25px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    background: #fffaf2;
+}
+
+
+/* =========================================
+   CONFIRMATION CARD
+========================================= */
+
+.confirmation-card {
+
+    width: 100%;
+    max-width: 650px;
+
+    padding: 55px 45px;
+
+    text-align: center;
+
+    background: #f5ead7;
+
+    border: 1px solid #d8b98a;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 15px 40px rgba(74, 44, 42, 0.10);
+}
+
+
+/* =========================================
+   SUCCESS ICON
+========================================= */
+
+.success-icon {
+
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 25px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: #6b1f2a;
+
+    color: #f5ead7;
+
+    font-size: 34px;
+
+    border: 3px solid #b89455;
+}
+
+
+/* =========================================
+   LABEL
+========================================= */
+
+.confirmation-label {
+
+    color: #b89455;
+
+    font-size: 13px;
+
+    letter-spacing: 4px;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.confirmation-card h1 {
+
+    margin: 15px 0;
+
+    color: #641b25;
+
+    font-size: 42px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================================
+   DIVIDER
+========================================= */
+
+.divider {
+
+    width: 80px;
+    height: 1px;
+
+    margin: 25px auto;
+
+    background: #b89455;
+}
+
+
+/* =========================================
+   MESSAGE
+========================================= */
+
+.main-message {
+
+    color: #4a2c2a;
+
+    font-size: 19px;
+
+    margin-bottom: 12px;
+}
+
+.sub-message {
+
+    max-width: 500px;
+
+    margin: 0 auto 30px;
+
+    color: #604f43;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   ORDER BOX
+========================================= */
+
+.order-box {
+
+    margin: 30px auto;
+
+    padding: 20px 25px;
+
+    max-width: 450px;
+
+    background: #fffaf2;
+
+    border: 1px solid #d8b98a;
+
+    border-radius: 12px;
+}
+
+.order-box p {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 20px;
+
+    padding: 10px 0;
+
+    color: #604f43;
+
+    font-size: 15px;
+}
+
+.order-box p + p {
+
+    border-top: 1px solid #ead8bb;
+}
+
+.order-box strong {
+
+    color: #641b25;
+
+    font-weight: bold;
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.confirmation-buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 18px;
+
+    margin-top: 30px;
+}
+
+.confirmation-buttons a {
+
+    display: inline-block;
+
+    padding: 13px 25px;
+
+    border-radius: 7px;
+
+    text-decoration: none;
+
+    font-family: Georgia, serif;
+
+    font-size: 14px;
+
+    letter-spacing: 0.5px;
+
+    transition: 0.3s ease;
+}
+
+
+/* PRIMARY */
+
+.primary-btn {
+
+    background: #6b1f2a;
+
+    color: #f5ead7;
+
+    border: 1px solid #6b1f2a;
+}
+
+.primary-btn:hover {
+
+    background: #8b2635;
+
+    transform: translateY(-2px);
+}
+
+
+/* SECONDARY */
+
+.secondary-btn {
+
+    background: transparent;
+
+    color: #6b1f2a;
+
+    border: 1px solid #9b6b35;
+}
+
+.secondary-btn:hover {
+
+    background: #fffaf2;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+
+    padding: 30px 20px;
+
+    background: #6b1f2a;
+
+    text-align: center;
+
+    border-top: 3px solid #9b6b35;
+}
+
+.footer p {
+
+    color: #f5ead7;
+
+    font-size: 14px;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+
+        padding: 18px 20px;
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .nav-links {
+
+        gap: 18px;
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .nav-links a {
+
+        font-size: 13px;
+    }
+
+    .confirmation-section {
+
+        padding: 60px 20px;
+    }
+
+    .confirmation-card {
+
+        padding: 40px 22px;
+    }
+
+    .confirmation-card h1 {
+
+        font-size: 34px;
+    }
+
+    .main-message {
+
+        font-size: 17px;
+    }
+
+    .confirmation-buttons {
+
+        flex-direction: column;
+
+        gap: 12px;
+    }
+
+    .confirmation-buttons a {
+
+        width: 100%;
+    }
+
+    .order-box p {
+
+        flex-direction: column;
+
+        gap: 5px;
+    }
+
+}

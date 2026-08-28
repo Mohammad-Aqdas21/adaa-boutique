@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Cart | ADAA Boutique</title>
+
+    <link rel="stylesheet" href="cart.css">
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            ADAA BOUTIQUE
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="collection.html">Collection</a>
+            </li>
+
+            <li>
+                <a href="featured.html">Featured</a>
+            </li>
+
+            <li>
+                <a href="about.html">About</a>
+            </li>
+
+            <li>
+                <a href="contact.html">Contact</a>
+            </li>
+
+            <li>
+                <a href="cart.html">
+                    🛒 Cart
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+
+    <!-- CART -->
+
+    <section class="cart-section">
+
+        <div class="cart-heading">
+
+            <span>✦ ADAA BOUTIQUE ✦</span>
+
+            <h1>Your Cart</h1>
+
+            <p>
+                Review your selected products before checkout.
+            </p>
+
+        </div>
+
+
+        <div id="cart-items">
+
+            <!-- Products will appear here -->
+
+        </div>
+
+
+        <div class="cart-summary">
+
+            <h2>
+                Total:
+                ₹<span id="cart-total">0</span>
+            </h2>
+
+            <button
+                class="checkout-btn"
+                onclick="checkout()"
+            >
+                Proceed to Checkout
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <footer class="footer">
+
+        <p>
+            © 2026 ADAA Boutique. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="cart.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,607 @@
+/* =========================================
+   ADAA BOUTIQUE — ABOUT PAGE
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+
+    font-family: Georgia, serif;
+    background: #fffaf2;
+    color: #4a2c2a;
+}
+
+
+/* ===== NAVBAR ===== */
+
+.navbar {
+    width: 100%;
+    padding: 20px 50px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background: #f8f1e3;
+    border-bottom: 1px solid #d8b98a;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #6b1f2a;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    position: relative;
+    color: #4a2c2a;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #8b2635;
+}
+
+
+/* ===== ABOUT SECTION ===== */
+
+.about {
+    flex: 1;
+
+    position: relative;
+
+    min-height: 650px;
+
+    padding: 100px 8%;
+
+    display: flex;
+    align-items: center;
+
+    background: #f5ead7;
+
+    border-bottom: 1px solid #d8b98a;
+
+    overflow: hidden;
+}
+
+
+/* Decorative background symbols */
+
+.about::before {
+    content: "✦";
+
+    position: absolute;
+    top: 55px;
+    left: 45px;
+
+    color: #b89455;
+    font-size: 30px;
+}
+
+.about::after {
+    content: "✦";
+
+    position: absolute;
+    right: 55px;
+    bottom: 45px;
+
+    color: #b89455;
+    font-size: 30px;
+}
+
+
+/* ===== MAIN CONTENT ===== */
+
+.about-content {
+    width: 100%;
+    max-width: 1150px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 45% 55%;
+
+    align-items: center;
+    gap: 70px;
+}
+
+
+/* =========================================
+   ABOUT IMAGE — CLEAN FRAME
+========================================= */
+
+.about-image-frame {
+    position: relative;
+
+    width: 240px;
+    height: 310px;
+
+    flex-shrink: 0;
+
+    padding: 6px;
+
+    background: #fffaf2;
+    border: 1px solid #d8b98a;
+
+    box-shadow: 0 8px 20px rgba(74, 44, 42, 0.12);
+
+    margin: 20px;
+}
+
+
+/* IMAGE */
+
+.about-image-frame img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+    object-position: center;
+
+    
+}
+
+
+/* SMALL DECORATION */
+
+.about-image-frame::before {
+    content: "✦";
+
+    position: absolute;
+
+    top: -10px;
+    left: -10px;
+
+    color: #b89455;
+
+    font-size: 14px;
+
+    z-index: 2;
+}
+
+
+.about-image-frame::after {
+    content: "✦";
+
+    position: absolute;
+
+    right: -10px;
+    bottom: -10px;
+
+    color: #b89455;
+
+    font-size: 14px;
+
+    z-index: 2;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .about-image-frame {
+        width: 250px;
+        height: 320px;
+
+        margin: 0 auto;
+    }
+
+}
+
+/* ===== TEXT ===== */
+
+.about-text {
+    position: relative;
+
+    text-align: left;
+
+    padding: 20px 10px;
+}
+
+.about-label {
+    color: #b89455;
+
+    font-size: 14px;
+    letter-spacing: 4px;
+
+    margin-bottom: 15px;
+}
+
+.about-text h1 {
+    color: #641b25;
+
+    font-size: 46px;
+    letter-spacing: 2px;
+
+    margin-bottom: 25px;
+}
+
+.about-text h1::after {
+    content: "✦";
+
+    display: block;
+
+    margin-top: 18px;
+
+    color: #b89455;
+
+    font-size: 20px;
+}
+
+.about-text p {
+    max-width: 580px;
+
+    color: #604f43;
+
+    font-size: 17px;
+    line-height: 1.9;
+
+    margin-bottom: 18px;
+}
+
+
+/* ===== DECORATIVE LINE ===== */
+
+.about-divider {
+    width: 80px;
+    height: 1px;
+
+    margin: 30px 0;
+
+    background: #b89455;
+}
+
+
+/* ===== FOOTER ===== */
+
+.footer {
+    padding: 30px 20px;
+
+    background: #6b1f2a;
+
+    text-align: center;
+
+    border-top: 3px solid #9b6b35;
+}
+
+.footer p {
+    color: #f5ead7;
+
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 18px 20px;
+
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 18px;
+
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .about {
+        padding: 70px 25px;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .about-image {
+        width: 100%;
+        max-width: 380px;
+        height: 450px;
+
+        margin: 0 auto;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .about-text h1 {
+        font-size: 36px;
+    }
+
+    .about-text p {
+        font-size: 15px;
+    }
+
+    .about-divider {
+        margin: 25px auto;
+    }
+}
+/* =========================================
+   NAVBAR HOVER ANIMATION — ABOUT PAGE
+========================================= */
+
+.nav-links a {
+    position: relative;
+    text-decoration: none;
+    color: #4a2c2a;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+/* Underline */
+.nav-links a::after {
+    content: "";
+
+    position: absolute;
+    left: 50%;
+    bottom: -7px;
+
+    width: 0;
+    height: 2px;
+
+    background: #9b6b35;
+
+    transform: translateX(-50%);
+    transition: width 0.3s ease;
+}
+
+/* Hover */
+.nav-links a:hover {
+    color: #8b2635;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* ===== FOOTER ===== */
+
+.footer {
+    padding: 30px 20px;
+    background: #6b1f2a;
+    text-align: center;
+    border-top: 3px solid #9b6b35;
+}
+
+.footer p {
+    margin: 0;
+    color: #f5ead7;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   FINAL ABOUT IMAGE OVERRIDE
+========================================= */
+
+.about-image-frame {
+    width: 240px !important;
+    height: 320px !important;
+
+    flex: 0 0 240px !important;
+    flex-shrink: 0 !important;
+
+    padding: 6px !important;
+
+    margin-right: 45px !important;
+
+    position: relative !important;
+
+    background: #fffaf2 !important;
+    border: 1px solid #d8b98a !important;
+
+    box-shadow: 0 8px 20px rgba(74, 44, 42, 0.12) !important;
+
+    overflow: hidden !important;
+}
+
+
+/* IMAGE — FRAME KO COMPLETELY FILL KAREGI */
+
+.about-image-frame img {
+    width: 100% !important;
+    height: 100% !important;
+
+    display: block !important;
+
+    object-fit: cover !important;
+    object-position: center !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    border: none !important;
+}
+
+
+/* DECORATION SMALL RAKHO */
+
+.about-image-frame::before {
+    font-size: 12px !important;
+}
+
+.about-image-frame::after {
+    font-size: 12px !important;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .about-image-frame {
+        width: 220px !important;
+        height: 290px !important;
+
+        flex: 0 0 220px !important;
+
+        margin-right: 0 !important;
+        margin-bottom: 30px !important;
+    }
+
+}
+
+/* =========================================
+   FINAL ABOUT IMAGE FIX
+========================================= */
+
+.about-image {
+    width: 280px !important;
+    height: 360px !important;
+
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+
+    padding: 7px !important;
+
+    background: #fffaf2 !important;
+
+    border: 1px solid #d8b98a !important;
+
+    box-shadow: 0 8px 20px rgba(74, 44, 42, 0.12) !important;
+
+    position: relative !important;
+
+    overflow: hidden !important;
+}
+
+
+/* IMAGE FRAME KO COMPLETELY FILL KARE */
+
+.about-image img {
+    width: 100% !important;
+    height: 100% !important;
+
+    display: block !important;
+
+    object-fit: cover !important;
+    object-position: center !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+
+/* SMALL FRAME DECORATION */
+
+.about-image::before {
+    content: "✦";
+
+    position: absolute;
+
+    top: -8px;
+    left: -8px;
+
+    color: #b89455;
+
+    font-size: 14px;
+
+    z-index: 2;
+}
+
+.about-image::after {
+    content: "✦";
+
+    position: absolute;
+
+    right: -8px;
+    bottom: -8px;
+
+    color: #b89455;
+
+    font-size: 14px;
+
+    z-index: 2;
+}
+
+
+/* IMAGE + TEXT GAP */
+
+.about-content {
+    column-gap: 45px !important;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .about-image {
+        width: 240px !important;
+        height: 310px !important;
+
+        margin: 0 auto !important;
+    }
+
+    .about-content {
+        column-gap: 0 !important;
+    }
+
+}
+
+/* =========================================
+   FINAL IMAGE SIZE + FRAME FIX
+========================================= */
+
+.about-image {
+    width: 400px !important;
+    height: 630px !important;
+
+    padding: 0px !important;
+
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+
+    border-radius: 14px !important;
+
+    overflow: hidden !important;
+
+    background: #fffaf2 !important;
+
+    border: 1px solid #d8b98a !important;
+
+    box-shadow: 0 8px 20px rgba(74, 44, 42, 0.12) !important;
+}
+
+.about-image img {
+    width: 100% !important;
+    height: 100% !important;
+
+    display: block !important;
+
+    object-fit: cover !important;
+    object-position: center !important;
+
+    border-radius: 10px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+}
